@@ -56,6 +56,7 @@
   <project path="base/web/webview" name="web_webview" remote="openharmony" revision="weekly_20261116" />
   <project path="base/security/crypto_framework" name="security_crypto_framework" remote="openharmony" revision="weekly_20261116" />
   <project path="base/security/certificate_framework" name="security_certificate_framework" remote="openharmony" revision="weekly_20261116" />
+  <project path="base/security/access_token" name="security_access_token" remote="openharmony" revision="weekly_20261116" />
   <project path="developtools/profiler" name="developtools_profiler" remote="openharmony" revision="weekly_20261116" />
   <project path="third_party/protobuf" name="third_party_protobuf" remote="openharmony" revision="weekly_20261116" />
   <project path="third_party/libexif" name="third_party_libexif" remote="openharmony" revision="weekly_20261116" />
